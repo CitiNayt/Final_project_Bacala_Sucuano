@@ -1,0 +1,268 @@
+
+/* =================================
+   STYLEHUB - CLOTHING STORE
+   Elegant Burgundy Boutique Theme
+================================= */
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #FFF8F0;
+    color: #4A1828;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background-color: #800020;
+    color: #FFF8F0;
+    padding: 25px 40px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 3px;
+    font-weight: normal;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: #FFF8F0;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #F8DDE5;
+    text-decoration: underline;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: #F8DDE5;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #800020;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #5C3040;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background-color: #800020;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 5px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background-color: #A64D69;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 25px;
+    text-align: center;
+}
+
+section h2 {
+    color: #800020;
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    width: 240px;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #E8D4DE;
+    box-shadow: 0 4px 12px rgba(128, 0, 32, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #800020;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #6B5361;
+    font-size: 15px;
+}
+
+/* BUTTONS */
+button {
+    background-color: #800020;
+    color: #FFF8F0;
+    border: none;
+    padding: 12px 22px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: Georgia, serif;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #A64D69;
+}
+
+/* ABOUT US */
+#about {
+    background-color: #E9E0F5;
+}
+
+#about p {
+    max-width: 700px;
+    margin: auto;
+    color: #5C3040;
+}
+
+/* CONTACT */
+#contact {
+    background-color: #F8DDE5;
+}
+
+#contact p {
+    margin: 8px;
+}
+
+/* CART */
+#cart {
+    background-color: #FFF8F0;
+}
+
+/* ACCOUNT */
+#account {
+    background-color: #E9E0F5;
+}
+
+/* BILLING */
+#billing {
+    background-color: #F8DDE5;
+}
+
+/* TABLE */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 600px;
+    background-color: white;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #E8D4DE;
+}
+
+th {
+    background-color: #800020;
+    color: white;
+}
+
+/* INPUT FIELDS */
+input {
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #D8B9C6;
+    border-radius: 5px;
+    font-family: Georgia, serif;
+}
+
+/* MEDIA PLAYER */
+audio {
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #800020;
+    color: #FFF8F0;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    table {
+        width: 100%;
+    }
+}
