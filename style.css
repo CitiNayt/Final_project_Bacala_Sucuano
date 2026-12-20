@@ -1,10 +1,9 @@
 
 /* =================================
-   STYLEHUB - CLOTHING STORE
-   Elegant Burgundy Boutique Theme
+   WOWNINA CLOTHING BOUTIQUE
+   Burgundy • Cream • Pink • Lavender
 ================================= */
 
-/* GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -17,78 +16,92 @@ html {
 
 body {
     font-family: Georgia, "Times New Roman", serif;
-    background-color: #FFF8F0;
+    background: #FFF8F0;
     color: #4A1828;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 /* HEADER */
+
 header {
-    background-color: #800020;
+    background: #800020;
     color: #FFF8F0;
-    padding: 25px 40px;
     text-align: center;
+    padding: 25px 15px;
 }
 
 header h1 {
-    font-size: 36px;
-    letter-spacing: 3px;
+    font-size: 38px;
+    letter-spacing: 5px;
     font-weight: normal;
 }
 
+header p {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
 nav {
-    margin-top: 15px;
+    margin-top: 18px;
 }
 
 nav a {
+    display: inline-block;
     color: #FFF8F0;
     text-decoration: none;
-    margin: 0 15px;
+    margin: 5px 12px;
     font-size: 15px;
-    transition: 0.3s;
 }
 
 nav a:hover {
     color: #F8DDE5;
-    text-decoration: underline;
 }
 
-/* HERO SECTION */
+/* HERO */
+
 .hero {
-    background-color: #F8DDE5;
+    background: #F8DDE5;
     text-align: center;
-    padding: 100px 20px;
+    padding: 100px 25px;
 }
 
 .hero h1 {
-    font-size: 48px;
     color: #800020;
-    margin-bottom: 15px;
+    font-size: 45px;
     font-weight: normal;
+    margin: 15px 0;
 }
 
 .hero p {
-    font-size: 18px;
-    color: #5C3040;
-    margin-bottom: 25px;
+    max-width: 650px;
+    margin: 10px auto;
+    color: #654454;
 }
 
 .hero button {
-    background-color: #800020;
+    margin-top: 20px;
+    padding: 14px 35px;
+}
+
+/* BUTTONS */
+
+button {
+    background: #800020;
     color: white;
-    padding: 13px 30px;
     border: none;
-    border-radius: 5px;
+    padding: 12px 22px;
+    border-radius: 4px;
     font-family: Georgia, serif;
-    font-size: 15px;
     cursor: pointer;
+    transition: 0.3s;
 }
 
-.hero button:hover {
-    background-color: #A64D69;
+button:hover {
+    background: #A64D69;
 }
 
-/* GENERAL SECTIONS */
+/* SECTIONS */
+
 section {
     padding: 65px 25px;
     text-align: center;
@@ -98,151 +111,109 @@ section h2 {
     color: #800020;
     font-size: 32px;
     font-weight: normal;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 /* PRODUCTS */
+
 .products {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 28px;
+    margin-top: 35px;
 }
 
 .card {
-    background-color: #FFFFFF;
-    width: 240px;
-    padding: 25px;
-    border-radius: 10px;
+    background: white;
+    width: 250px;
+    padding: 15px;
     border: 1px solid #E8D4DE;
-    box-shadow: 0 4px 12px rgba(128, 0, 32, 0.08);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(128,0,32,0.08);
     transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 5px;
 }
 
 .card h3 {
     color: #800020;
-    font-size: 21px;
+    font-size: 20px;
     font-weight: normal;
-    margin-bottom: 10px;
+    margin-top: 12px;
 }
 
 .card p {
-    color: #6B5361;
-    font-size: 15px;
+    color: #8B5267;
+    font-size: 17px;
 }
 
-/* BUTTONS */
-button {
-    background-color: #800020;
-    color: #FFF8F0;
-    border: none;
-    padding: 12px 22px;
-    margin-top: 15px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-family: Georgia, serif;
-    transition: 0.3s;
-}
+/* ABOUT */
 
-button:hover {
-    background-color: #A64D69;
-}
-
-/* ABOUT US */
 #about {
-    background-color: #E9E0F5;
+    background: #E9E0F5;
 }
 
 #about p {
     max-width: 700px;
-    margin: auto;
-    color: #5C3040;
+    margin: 15px auto;
+}
+
+/* SHOPPING CART */
+
+#cart {
+    background: #FFF8F0;
+}
+
+#cartItems {
+    list-style: none;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#cartItems li {
+    background: white;
+    border: 1px solid #E8D4DE;
+    padding: 12px;
+    margin: 10px;
+    border-radius: 5px;
 }
 
 /* CONTACT */
+
 #contact {
-    background-color: #F8DDE5;
-}
-
-#contact p {
-    margin: 8px;
-}
-
-/* CART */
-#cart {
-    background-color: #FFF8F0;
-}
-
-/* ACCOUNT */
-#account {
-    background-color: #E9E0F5;
-}
-
-/* BILLING */
-#billing {
-    background-color: #F8DDE5;
-}
-
-/* TABLE */
-table {
-    margin: auto;
-    border-collapse: collapse;
-    width: 80%;
-    max-width: 600px;
-    background-color: white;
-}
-
-th, td {
-    padding: 15px;
-    border: 1px solid #E8D4DE;
-}
-
-th {
-    background-color: #800020;
-    color: white;
-}
-
-/* INPUT FIELDS */
-input {
-    padding: 12px;
-    margin: 10px;
-    border: 1px solid #D8B9C6;
-    border-radius: 5px;
-    font-family: Georgia, serif;
-}
-
-/* MEDIA PLAYER */
-audio {
-    margin-top: 15px;
+    background: #F8DDE5;
 }
 
 /* FOOTER */
+
 footer {
-    background-color: #800020;
+    background: #800020;
     color: #FFF8F0;
     text-align: center;
     padding: 25px;
-    font-size: 14px;
 }
 
 /* MOBILE RESPONSIVE */
+
 @media screen and (max-width: 600px) {
 
-    header {
-        padding: 20px;
-    }
-
     header h1 {
-        font-size: 28px;
+        font-size: 30px;
     }
 
     nav a {
-        display: inline-block;
-        margin: 7px;
+        margin: 5px;
+        font-size: 13px;
     }
 
     .hero {
@@ -260,9 +231,10 @@ footer {
 
     .card {
         width: 90%;
+        max-width: 320px;
     }
 
-    table {
-        width: 100%;
+    section {
+        padding: 45px 15px;
     }
 }
